@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- main div -->
+    <div class="container" >
+        <div class="input">
+            <!-- child div -->
+<input type="text" id="PasswordInpute" value="">
+</div>
+<!-- div 1 -->
+<div class="option">
+    <div class="text">
+       <p> Password Length</p> <input type="number" value="8" id="PasswordLength">
+    </div>
+    <!-- div 2 -->
+    <div class="text">
+       <p>Including UpperCase</p> <input type="checkbox" id="upper">
+    </div>
+    <!-- div 3 -->
+    <div class="text">
+       <p>Including LowerCase</p> <input type="checkbox" id="lower">
+    </div>
+    <!-- div 4 -->
+    <div class="text">
+       <p>Including Number</p> <input type="checkbox" id="num">
+    </div>
+    <!-- div 5 -->
+    <div class="text">
+       <p>Including Symbol</p> <input type="checkbox" id="sym">
+    </div>
+<!-- btn -->
+ <button onclick="myfun()">Generator Password</button>
+</div>
+    </div>
+
+    <script src="./app.js"></script>
+</body>
+</html>
